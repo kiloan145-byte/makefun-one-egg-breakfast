@@ -8,11 +8,12 @@ Entry for the make.fun bounty "One Egg, One Seriously Upgraded Breakfast":
 upgrade one plain egg into the best quick breakfast with one smart addition
 or trick, in a single plain-text line of at most 180 characters.
 
-> Scatter grated cheddar in a sizzling pan, crack one egg over it, and fry until the cheese crisps into a lacy golden skirt around a molten, jammy yolk.
+> Fry one egg in a spoonful of chili crisp until the white blisters into lacy, golden edges, then spoon the garlicky red oil over a yolk that spills like sauce.
 
-The one addition is grated cheddar. Instead of sitting on top as a topping,
-it fries underneath the egg into a lacy, golden, crisp cheese skirt that
-seasons the egg and adds crunch against the molten, jammy yolk.
+The one addition is chili crisp. It replaces the cooking fat and the
+seasoning at once: the egg fries in garlicky red oil, the white blisters
+into lacy golden edges, and spooning the oil back over the molten yolk
+turns the yolk itself into the sauce.
 
 ## Run
 

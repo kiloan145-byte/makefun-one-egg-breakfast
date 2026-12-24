@@ -2,7 +2,10 @@
 """Write the one-line entry for the make.fun bounty.
 
 One Egg, One Seriously Upgraded Breakfast: one plain egg upgraded with
-one smart addition -- grated cheddar that fries into a crisp cheese skirt.
+one smart addition -- a spoonful of chili crisp. The egg fries in the
+garlicky red oil until its white blisters into lacy, golden edges, and
+the oil is spooned back over a yolk that spills like sauce. One jar,
+one pan, under two minutes: heat, crunch, garlic, and a molten yolk.
 """
 
 import os
@@ -10,9 +13,9 @@ import stat
 import sys
 
 ENTRY = (
-    "Scatter grated cheddar in a sizzling pan, crack one egg over it, "
-    "and fry until the cheese crisps into a lacy golden skirt around "
-    "a molten, jammy yolk."
+    "Fry one egg in a spoonful of chili crisp until the white blisters "
+    "into lacy, golden edges, then spoon the garlicky red oil over a "
+    "yolk that spills like sauce."
 )
 
 
